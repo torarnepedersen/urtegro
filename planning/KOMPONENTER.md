@@ -25,11 +25,21 @@ Status: UNDER ARBEID - ikke komplett
 | Buck converter | 12V → 5V for ESP | 1 | Avklares |
 | T8 mutter (brass) | T8 2mm pitch | 2 | Sjekk om medfølger |
 | Lager | 608ZZ eller KFL08 | 4 | Avklares |
-| Rammeprofil | 2020 aluminium ekstrudering | TBD | Avklares |
+| Rammeprofil | **3D-print** (PETG/ABS anbefalt) | TBD | Bekreftet: 3D-print |
 | Endestop-brytere | Mikrobryters (limit switch) | 2-4 | Avklares |
 | Kondensatorer | 100µF for motordriver | 2 | Avklares |
 | Kabler | Dupont, silikonledning | div | |
 | Skruer/muttere | M3, M5 div lengder | div | |
+
+## Designvalg (bekreftet)
+
+- **Ramme og struktur**: Mest mulig 3D-print (PETG anbefalt - temperaturbestandig og sterkere enn PLA)
+- **Vannsystem**: Solenoidventil + slange, gravitasjonsdrevet fra opphøyd kar
+
+## Avventer avklaring fra bruker
+
+- LED-lys: modell, watt, dimensjoner og vekt (viktig for å dimensjonere ramme og motor)
+- Motordriver: har bruker A4988 eller TMC22xx liggende?
 
 ## Notater
 
