@@ -1,0 +1,26 @@
+# Firmware
+firmware/.pio/
+firmware/.vscode/
+firmware/build/
+*.bin
+*.elf
+
+# CAD
+*.bak
+*.backup
+*.FCBak
+mechanical/cad/__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/settings.json
+*.swp
+*~
+
+# KiCad backup
+hardware/schematics/*-backups/
+hardware/schematics/*.000
